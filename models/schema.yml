@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: txn_merge_naive
+    columns:
+      - name: transaction_id
+        data_tests:
+          - unique
+  - name: txn_merge_tuned
+    columns:
+      - name: transaction_id
+        data_tests:
+          - unique

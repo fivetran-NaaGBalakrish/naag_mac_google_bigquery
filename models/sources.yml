@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: naag_mac_raw
+    database: internal-sales
+    schema: naag_mac_raw
+    tables:
+      - name: bank_transactions
+        config: 
+          event_time: txn_ts
+      - name: bank_txn_batch_1
+        config:
+          event_time: txn_ts
